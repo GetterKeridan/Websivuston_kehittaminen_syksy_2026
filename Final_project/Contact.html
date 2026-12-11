@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+     
+      </style>
+    <header>
+    <style>
+      header {
+        background-color: white;
+        padding: 10px;
+        text-align: center;
+      } 
+      </style>
+
+    <h1>Café</h1>
+    <ul class="nav nav-pills">
+      <li class="nav-item">
+        <a class="nav-link" href="./index.html">Home</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="./Menu.html">Menu</a>
+      </li>
+     
+      <li class="nav-item">
+        <a class="nav-link" href="./Gallery.html">Gallery</a>
+      </li>
+      
+       <li class="nav-item">
+        <a class="nav-link active" aria-current="page" href="./Contact.html">Order online</a>
+      </li>
+
+    </ul>
+
+  </header>
+  <main>
+    <h1 class="order-title">Order your favorites</h1>
+    <div class="order-container">
+    <form class="row g-3">
+  <div class="col-md-6">
+    <label for="inputEmail4" class="form-label">Full Name</label>
+    <input type="Full name" class="form-control" id="inputEmail4">
+  </div>
+  <div class="col-md-6">
+    <label for="inputPassword4" class="form-label">Email</label>
+    <input type="Email" class="form-control" id="inputPassword4">
+  </div>
+  <div class="col-12">
+    <label for="inputAddress" class="form-label">Address</label>
+    <input type="text" class="form-control" id="inputAddress" placeholder="1234 Main St">
+  </div>
+  <div class="col-12">
+    <label for="inputAddress2" class="form-label">Address 2</label>
+    <input type="text" class="form-control" id="inputAddress2" placeholder="Apartment, studio, or floor">
+  </div>
+  <div class="col-md-6">
+    <label for="inputCity" class="form-label">City</label>
+    <input type="text" class="form-control" id="inputCity">
+  </div>
+  <div class="col-md-4">
+    <label for="inputState" class="form-label">State</label>
+    <select id="inputState" class="form-select">
+      <option selected>Choose...</option>
+      <option>...</option>
+    </select>
+  </div>
+  
+   <h4> Choose Your Product </h4>
+  <div class="input-group mb-3">
+  <select class="form-select" id="inputGroupSelect02">
+    <option selected>Chocolate cake - 3,50 €</option>
+    <option value="1">Espresso - 4,20 €</option>
+    <option value="2">Cappuccino - 4,50 €</option>
+    <option value="3">Latte - 4,80 €</option>
+  </select>
+  <label class="input-group-text" for="inputGroupSelect02">Options</label>
+</div>
+ <fieldset class="row mb-3">
+     <h4> Delivery Options</h4>
+    <div class="col-sm-10">
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios1" value="option1" checked>
+        <label class="form-check-label" for="gridRadios1">
+          Home delivery
+        </label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="gridRadios" id="gridRadios2" value="option2">
+        <label class="form-check-label" for="gridRadios2">
+          Pick up from the store
+        </label>
+      </div>
+    
+    </div>
+  </fieldset>
+ <h4> Payment Method</h4>
+  <div class="form-check">
+  <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+  <label class="form-check-label" for="checkDefault">
+    Card payment
+  </label>
+</div>
+<div class="form-check">
+  <input class="form-check-input" type="checkbox" value="" id="checkChecked" checked>
+  <label class="form-check-label" for="checkChecked">
+    Cash payment
+  </label>
+</div>
+  
+  <div class="mb-3">
+  <label for="exampleFormControlTextarea1" class="form-label">Additional wishes</label>
+  <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+</div>
+  <div class="col-12">
+    <div class="form-check">
+      <input class="form-check-input" type="checkbox" id="gridCheck">
+      <label class="form-check-label" for="gridCheck">
+        Check me out
+      </label>
+    </div>
+  </div>
+  <div class="col-12">
+    <button type="submit" class="btn btn-primary">Submit</button>
+  </div>
+</form>
+</div>
+  </main>
+  <footer>
+     <div>
+            <h3>Explore</h3>
+
+            <p><a href="./index.html">Home</a></p>
+            <p><a href="./menu.html">Menu</a></p>
+            <p><a href="./gallery.html">Gallery</a></p>
+            <p><a href="./contact.html">Order online</a></p>
+
+        </div>
+        <div>
+            <h3>Contact</h3>
+            <p> Address: Helsinki, Finland </p>
+            <p>Phone: +358 123 456 789</p>
+            <p>Email: info@cafe.com</p>
+        </div>
+        <div>
+            <h3>Opening Hours</h3>
+            <p>Monday - Friday: 8:00 AM - 10:00 PM</p>
+            <p>Saturday - Sunday: 9:00 AM - 8:00 PM</p>
+        </div>
+        <div>
+            <h3>Follow Us</h3>
+            <p>Instagram: @cafe</p>
+            <p>Facebook: Cafe </p>
+            <p>TikTok: @cafe</p>
+        </div>
+
+        <p class="copyright">Copyright 2026</p>
+  </footer>
+</body>
+</html>

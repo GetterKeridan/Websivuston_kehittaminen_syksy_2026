@@ -6,43 +6,102 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!--mahdollistaa verkkosivun mukautumisen eri näyttökokoihin-->
     <title> Café </title>
+
     <link rel="stylesheet" href="./style.css"> <!--linkitetään ulkoinen CSS-tiedosto-->
-    
+
 </head>
 
 <body>
+
     <header>
         <div class="top-bar">
             <h1>Café</h1>
             <nav class="responsive-nav"> <!--navigointipalkki-->
                 <button class="menu-toggle">☰ Menu</button> <!--valikkopainike-->
-                <ul class="nav-list">  <!--navigointilista-->
+                <ul class="nav-list"> <!--navigointilista-->
                     <li><a href="./index.html">Home</a></li>
                     <li><a href="./menu.html">Menu</a></li>
                     <li><a href="./gallery.html">Gallery</a></li>
-                    <li><a href="./contact.html">Contact</a></li>
+                    <li><a href="./contact.html">Order online</a></li>
                 </ul>
-        </nav>
+            </nav>
         </div>
-       <div class="animation-box"> Welcome!</div>
+        <div class="animation-box"> Welcome!</div>
+        <div class="home-image">
+    <img src="./images/Kahvila.jpg" class="img-fluid" alt="A photo of cafe">
+</div>
     </header>
-        <div class="home-image">     <!--etusivun taustakuva--> 
-     <img src="./images/Kahvila.jpg" alt= "A photo of cafe">
-    </div>
-       
-    </header>
-    <main>
-        <div class="content-box">
-        <h3> About Us</h3>
-        <blockquote class="quote"> Welcome to our newly opened Cafe. We offer to you cozy place where you can enjoy great coffee and
-            spend time with your friends and family. We also offer delicious desserts. 
-            We offer a wide variety of delicious drinks and food, with a special focus on sweet treats and desserts.
-        </blockquote>
-        </div>
+   
+
     
+    <main>
+    <section>
+        <h2> Our Bestsellers</h2>
+
+   <div class="drinks-container">
+
+    <div class="drink">
+        <img src="./images/ice tea.jpg" alt="Peach Iced Tea">
+        <h3>Peach Iced Tea</h3>
+        <p>A refreshing peach iced tea.</p>
+    </div>
+
+    <div class="drink">
+        <img src="./images/ghasoub-ai-generated-8406380.png" alt="Strawberry Milkshake">
+        <h3>Strawberry Milkshake</h3>
+        <p>A creamy strawberry milkshake.</p>
+    </div>
+    </div>
+   
+  
+
+</div>
+        <section class="about-section">
+        <div class="content-container">
+        <div class="content-box">
+            <h3> About Us</h3>
+            <blockquote class="quote"> Welcome to our newly opened Cafe. We offer to you cozy place where you can enjoy
+                great coffee and
+                spend time with your friends and family. We also offer delicious desserts.
+                We offer a wide variety of delicious drinks and food, with a special focus on sweet treats and desserts.
+            </blockquote>
+        </div>
+        <img src="./images/54f969f9-e7a2-43b0-8caa-e5d8864b6e65.png" alt="A photo of cafe" class="content-image"
+style="width: 300px; height: auto; max-width: 300%;">
+</div>
+</section>
     </main>
     <footer>
-    <p> Copyright 2026 </p>
+
+        <div>
+            <h3>Explore</h3>
+
+            <p><a href="./index.html">Home</a></p>
+            <p><a href="./menu.html">Menu</a></p>
+            <p><a href="./gallery.html">Gallery</a></p>
+            <p><a href="./contact.html">Order online</a></p>
+
+        </div>
+        <div>
+            <h3>Contact</h3>
+            <p> Address: Helsinki, Finland </p>
+            <p>Phone: +358 123 456 789</p>
+            <p>Email: info@cafe.com</p>
+        </div>
+        <div>
+            <h3>Opening Hours</h3>
+            <p>Monday - Friday: 8:00 AM - 10:00 PM</p>
+            <p>Saturday - Sunday: 9:00 AM - 8:00 PM</p>
+        </div>
+        <div>
+            <h3>Follow Us</h3>
+            <p>Instagram: @cafe</p>
+            <p>Facebook: Cafe </p>
+            <p>TikTok: @cafe</p>
+        </div>
+
+        <p class="copyright">Copyright 2026</p>
+
     </footer>
 
 </body>

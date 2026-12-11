@@ -2,6 +2,11 @@ body {
     background-color:lavender;
   
 }
+.home-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
 
 
 h1::after {        /* h1 otsikon jälkeen tulee sydän-merkki */
@@ -84,7 +89,7 @@ h1 {         /*teksi on sivuston keskellä ylhäällä */
 
 
 
-@media (max-width: 600px) {
+@media (max-width: 600px) {              /*nav pallki*/
     .responsive-nav .nav-list {
         display: none;
     }
@@ -114,18 +119,40 @@ h1 {         /*teksi on sivuston keskellä ylhäällä */
         height: 350px;
     }
 }
+.about-section {
+    background-color: #d2a6b5;
+    padding: 40px;
+    margin: 40px auto;
+    border-radius: 20px;
+    width: 85%;
+}
+.content-container {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 10px;
+}
 .content-box {
   padding: 30px;
   margin: 10px;
   background-color: #f4cfe9;
   border: 3px solid #db7e9d;
-  border-radius: 10%;
+  border-radius: 15px;
   max-width: 50%;
   margin: 10px auto;
-  margin-top: 5%;
-  
-  
-  
+  margin-top: 5%; 
+}
+.content-image {
+   width: 300px;
+    height: auto;
+    margin-left: -50px;
+    .section {
+      background-color: #e54cb7;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
 }
 @media (max-width: 600px) {
     .content-box {
@@ -174,12 +201,206 @@ h1 {         /*teksi on sivuston keskellä ylhäällä */
 
   .quote {
     padding-right: 30px;
+  @media (max-width: 600px) {
+    .content-container {
+        flex-direction: column;
+    }
+
+    .content-box {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .content-image {
+        max-width: 100%;
+        height: auto;
+       border-radius: 15px;
+}
+    }
+}@media screen and (max-width: 768px) {
+
+    .content-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .content-box {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .content-image {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+    }
+
+    .about-section {
+        width: 90%;
+        box-sizing: border-box;
+        padding: 20px;
+    }
   }
+  
 }
 
-      
+h2 {
+  text-align: center;
+  padding-top: 20px;
+  }
+.card {                              /*kuvat kahvivalikoimasta*/
+    max-width: 250px;
+    font-style: italic;
+    
+}
+
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+.card-group {                      /*kahvikuvien sijainti on sivuston keskellä*/
+    justify-content: center;
+    gap: 20px;
+     margin-bottom: 80px;
+
+}
+
+.card img:hover {        /*kuvaan tulee varjostus kun hiiri on kuvan päällä ja kuva suurenee*/
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    transition: box-shadow 0.3s ease-in-out;
+    transform: scale(1.1);
+}
+ 
+footer {
+    background-color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-around;
+}
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+}
+footer {
+    position: relative;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 30px;
+    bottom: -10px;
+    position: absolute;
+}
+.content-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  top: 10px;
+  position:relative;
+}
+.menu-title::after {
+    content: none;
+}
+.order-container {       /*tilauslomakkeen laatikko*/
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #fce4ec;
+    border-radius: 20px;
+}
+                         
+.drinks-container {             /*etusivun juomien kuvat*/
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 20px;
+    align-items: center;
+}
+
+.drink {
+    width: 300px;
+    text-align: center;
+}
+
+.drink img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    
+}
+.order-title::after {
+    content: none;
+}
+.carousel-item img {
+    width: 40%;          /* kuvien koko */
+    height: 250px; 
+    object-fit: contain;
+    margin: 0 auto;
+    border: 4px solid white;  /*kuvien reunuksen väri*/
+   
+}
+.carousel-control-prev,.carousel-control-next {       
+    width: 70%;       /*nuolet ovat lähempänä kuvia*/
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: darkgray;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    background-size: 50%;
+}
+#carouselExample {               
+    margin-top: 40px;               /*koko karuselli osio on keksellä sivua ja sen ympärillä on tilaa*/ 
+    margin-bottom: 40px;
+}
+.gallery-title::after {   
+    content: none;
+}
 
 
+.content-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+}
 
+.content-box {
+    flex: 1;
+    min-width: 0;
+}
+.quote {
+    font-size: 17px;
+    line-height: 1.7;
+    overflow-wrap: break-word;
+    margin: 0;
+}
 
-      
+.content-image {
+    width: 40%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 15px;
+}
+
+@media (max-width: 768px) {
+    .content-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .content-box {
+        width: 100%;
+    }
+
+    .content-image {
+        width: 100%;
+        max-width: 350px;
+    }
+}
