@@ -77,8 +77,18 @@ h1 {         /*teksi on sivuston keskellä ylhäällä */
     }
     .menu-toggle{      /*menu- painike tulee näkyviin puhelin-näytöllä*/
         display: none;
-       } 
-       .top-bar {      /*sivuston yläpalkki*/
+        background-color: rgb(247, 203, 225);
+        color: black;
+        border: 1px solid black;
+        border-radius: 5px;
+        cursor: pointer;      /* hiiren osoitin muuttuu sormeksi kun se on painikkeen päällä*/
+    }
+    .menu-toggle:hover {      /*menu-painikkeen väri muuttuu kun hiiri on sen päällä*/
+        background-color: rgb(245, 153, 199);
+        color: black;
+        
+      }
+        .top-bar {      /*sivuston yläpalkki*/
     background-color: white;
     width: 100%;
     padding: 10px;
@@ -87,9 +97,26 @@ h1 {         /*teksi on sivuston keskellä ylhäällä */
 }
 
 
+@media (min-width: 601px) and (max-width: 1000px) {
+
+    .nav-list {
+        display: flex;
+        gap: 15px;
+    }
+
+    .nav-list a {
+        font-size: 15px;
+    }
+
+}
 
 
-@media (max-width: 600px) {              /*nav pallki*/
+
+
+
+
+
+@media (max-width: 601px) {              /*nav pallki*/
     .responsive-nav .nav-list {
         display: none;
     }
@@ -344,7 +371,7 @@ footer {
 .carousel-control-prev,.carousel-control-next {       
     width: 70%;       /*nuolet ovat lähempänä kuvia*/
 }
-.carousel-control-prev-icon,
+.carousel-control-prev-icon,            /*nuolet tausta on tummanharmaa, jotta erottuisi paremmin*/
 .carousel-control-next-icon {
     background-color: darkgray;
     border-radius: 50%;
